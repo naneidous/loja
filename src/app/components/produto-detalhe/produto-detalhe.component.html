@@ -1,0 +1,11 @@
+<div *ngIf="produto; else carregando">
+  <h2>{{ produto.nome }}</h2>
+  <img *ngIf="produto.imagemUrl" [src]="produto.imagemUrl" alt="{{ produto.nome }}">
+  <p>{{ produto.descricao }}</p>
+  <p>preço: R$ {{ produto.preco | number:'1.2-2' }}</p>
+  <p *ngIf="produto.estoque !== undefined">estoque: {{ produto.estoque }}</p>
+</div>
+
+<ng-template #carregando>
+  <p>carregando...</p>
+</ng-template>

@@ -1,0 +1,15 @@
+div {
+  border: 1px solid #ccc;
+  padding: 20px;
+  max-width: 400px;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
